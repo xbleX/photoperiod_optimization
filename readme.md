@@ -1,5 +1,5 @@
-三种优化算法：CMA、GA、PSO。
+Three optimization algorithms: CMA, GA, and PSO.
 
-选择不同生长模型带 -v 参数运行。
+Run with the -v parameter to select different growth models.
 
-0代表one state 2003, 32代表one state 1994, 64代表two state 1994。默认64。
+0 represents the 2003 single-state model, 32 represents the 1994 single-state model, and 64 represents the 1994 two-state model. The default is 64.
